@@ -2,7 +2,7 @@ TIDEFALL · 潮汐城
 RJ Interactive
 
 Original city and artwork direction, story, procedural models and audio effects.
-Title art, ad and storefront atlases, apartment facade and sky panorama created for this project with OpenAI image generation.
+Title art, contact portraits, ad and storefront atlases, apartment facade and sky panorama created for this project with OpenAI image generation.
 Three.js and addons (MIT) — see three-license.txt
 Barlow Condensed and IBM Plex Mono via Fontsource (SIL OFL) — see fonts/.
 
