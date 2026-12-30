@@ -23,3 +23,9 @@ Bugatti Bolide — DRIVER-FIRE
 https://sketchfab.com/3d-models/bugatti-bolide-bbbb83ffd9ec4619b8d51b32a1c677cd
 
 Draco decoder © The Draco Authors. Apache 2.0, see motors/draco/LICENSE.txt.
+
+Vtol helicopter and Escursion- Air Support Platform — VertaScan (https://sketchfab.com/VertaScan)
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+RJ web editions with mesh and texture optimization, adjusted scale, lighting, animation and materials for Tidefall.
+https://sketchfab.com/3d-models/vtol-helicopter-557fe80d94cb4a45b19d13070662ac48
+https://sketchfab.com/3d-models/escursion-air-support-platform-7ca3a89a08fb40739197780dc5b14fd7
