@@ -14,8 +14,8 @@
     />
     <link rel="icon" href="./mark.svg" type="image/svg+xml" />
     <link rel="preload" as="image" href="./art/boulevard.webp" />
-    <script type="module" crossorigin src="./assets/index-mUcey10v.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DDhS1X-O.css">
+    <script type="module" crossorigin src="./assets/index-DE3cEMq9.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-gvTyFowp.css">
   </head>
   <body data-mode="home">
     <canvas id="world" aria-label="潮汐城三维场景" tabindex="-1"></canvas>
@@ -60,12 +60,16 @@
             <b>进入城市</b><span>ENTER</span
             ><svg viewBox="0 0 26 18"><path d="M0 9H24M15 1L24 9 15 17" /></svg>
           </button>
+          <button class="launch primary race-link" data-cmd="prix">
+            <b>凌港大奖赛</b><span>GRAND PRIX</span
+            ><svg viewBox="0 0 26 18"><path d="M1 17L9 1M9 17L17 1M17 17L25 1" /></svg>
+          </button>
           <button class="link" data-cmd="help"><b>操作指南</b><span>CONTROLS</span></button>
           <button class="link" data-cmd="settings"><b>系统设置</b><span>SETTINGS</span></button>
         </nav>
       </div>
       <footer>
-        <span id="version">BUILD 0.9.0</span><span class="divider"></span
+        <span id="version">BUILD 0.10.0</span><span class="divider"></span
         ><button data-cmd="credits">制作名单</button><span id="edition">潮汐城　 /　 雨市堤岸</span>
       </footer>
     </main>
@@ -110,6 +114,7 @@
         <button data-hold="jump" id="tJump">跳跃</button>
       </div>
     </div>
+    <section id="prix" aria-label="凌港大奖赛" hidden></section>
     <div id="overlay" hidden>
       <section id="menu" role="dialog" aria-modal="true" aria-label="菜单"></section>
     </div>
