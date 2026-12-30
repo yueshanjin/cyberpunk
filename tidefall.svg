@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 270" role="img" aria-label="TIDEFALL 潮汐城">
+ <defs>
+   <linearGradient id="titanium" x1="0" x2=".09" y1="0" y2="1">
+    <stop stop-color="#ffffff"/><stop offset=".31" stop-color="#e0faff"/>
+    <stop offset=".53" stop-color="#9bd2de"/><stop offset=".56" stop-color="#e8ffff"/>
+    <stop offset=".89" stop-color="#b1e7ec"/><stop offset="1" stop-color="#74deea"/>
+   </linearGradient>
+   <linearGradient id="ion"><stop stop-color="#52f5ff" stop-opacity="0"/><stop offset=".32" stop-color="#72ffff"/><stop offset=".84" stop-color="#d9ffff"/><stop offset="1" stop-color="#72ffff" stop-opacity="0"/></linearGradient>
+   <linearGradient id="arc" x1="0" x2="1" y2=".4"><stop stop-color="#ff9962"/><stop offset="1" stop-color="#ff4629"/></linearGradient>
+   <g id="letters" fill-rule="evenodd">
+    <path d="M-26 15L44 0H210L187 29H129L115 94L70 151L91 29H7L54 19Z"/>
+    <path d="M220 0H258L235 116H197Z"/>
+    <path d="M269 0H388L412 25L398 91L361 116H246L260 45L300 33L289 89H346L362 78L371 37L359 26H264L297 20L265 20Z"/>
+    <path d="M431 0H566L542 27H425ZM423 39H527L505 65H455L450 89H527L505 116H408Z"/>
+    <path d="M576 0H722L699 27H570ZM568 39H670L644 67H600L595 95L550 147Z"/>
+    <path d="M744 0H786L816 116H776L771 92H699L721 68H766L759 32L683 116H635Z"/>
+    <path d="M827 0H865L848 87H931L907 116H826L814 78Z"/>
+    <path d="M949 0H987L970 87H1072L1038 103L1056 105L956 117H924Z"/>
+   </g>
+ </defs>
+ <g transform="translate(36 23) skewX(-6) scale(.987 1)">
+  <path d="M-13 6L69 -8H289L284 -4H89Z M792 -5H928L934 -11H857Z" fill="url(#arc)"/>
+  <use href="#letters" fill="#053b4c" y="5"/>
+  <use href="#letters" fill="url(#titanium)"/>
+  <path d="M46 0H210L206 5H36ZM270 0H388L393 5H269ZM430 0H566L562 5H429ZM576 0H722L718 5H575ZM744 0H786L787 5H740ZM827 0H865L864 5H826ZM949 0H987L986 5H948Z" fill="white"/>
+  <path d="M112 46L119 47L113 81L83 129ZM265 48L292 40L263 51ZM362 78L395 30L382 75L350 87ZM415 106L446 86L449 69L439 90ZM561 125L593 52L582 89ZM756 11L764 8L681 108H670ZM845 88L899 88L853 93L827 111ZM973 87H1044L970 93L934 111Z" fill="#f2ffff" opacity=".66"/>
+  <path d="M103 65L97 95L51 166L123 83L127 58L119 87L110 94L138 31Z M438 33L556 30L516 36H445Z M574 33L710 30L647 36H578Z M591 90L522 169L580 118Z M916 28L938 0H917L895 28Z M908 38L877 77H898L929 38Z" fill="url(#arc)"/>
+  <path d="M10 88L337 72L254 81Z M483 78L1059 53L886 66Z M166 123L555 120L470 126Z M894 122H969L950 126H888Z" fill="url(#ion)"/>
+ </g>
+ <g fill="none" stroke="#d6ffff" stroke-width="7.4" stroke-linecap="square" stroke-linejoin="bevel" transform="translate(340 184) skewX(-10)">
+  <!-- 潮 -->
+  <path d="M0 4L11 10M-2 26L8 32M1 64L12 44 M23 9H56M40 1V19 M24 21H54V43H24Z M26 32H53 M22 54H56 M39 47V68 M60 67L67 50V3H89V64H80 M68 21H88 M68 38H88"/>
+  <!-- 汐 -->
+  <path transform="translate(156)" d="M0 4L12 10M-2 26L9 32M1 64L12 44 M48 1L37 20L23 30 M42 12H83L74 35L56 52L25 68 M35 26L55 41"/>
+  <!-- 城 -->
+  <path transform="translate(304)" d="M2 20H22 M13 3V52M2 58L23 47 M23 67L31 46V14H88M32 30H51V51H42 M61 0L65 36L73 56L87 68L90 57 M86 28L76 46L55 67 M77 0L84 5"/>
+ </g>
+ <path fill="url(#ion)" d="M32 218H306L290 220H32ZM746 218H1017L763 221H746Z"/>
+ <g fill="url(#arc)">
+   <path d="M273 224L286 210H301L288 224Z M752 224L765 210H780L767 224Z"/>
+ </g>
+</svg>
