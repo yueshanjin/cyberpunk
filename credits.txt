@@ -11,7 +11,7 @@ https://polyhaven.com/a/asphalt_02
 https://polyhaven.com/a/concrete_wall_004
 https://polyhaven.com/a/rusty_metal_02
 
-Tidefall GP • player vehicles
+Tidefall GP • player vehicles and street R–7 (MC20)
 User's Sketchfab collection, web editions from the RJ fleet. Meshes reduced, oriented, wheel assemblies separated and textures compressed for WebGL. New materials, liveries, lighting and animated effects for Tidefall. Names and specifications in the race are fictional.
 CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 
@@ -29,3 +29,8 @@ CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
 RJ web editions with mesh and texture optimization, adjusted scale, lighting, animation and materials for Tidefall.
 https://sketchfab.com/3d-models/vtol-helicopter-557fe80d94cb4a45b19d13070662ac48
 https://sketchfab.com/3d-models/escursion-air-support-platform-7ca3a89a08fb40739197780dc5b14fd7
+
+Aquaris — Arty Locksmith (https://sketchfab.com/artylocksmith)
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+https://sketchfab.com/3d-models/aquaris-536c520fbba247029cce4e1ee26891b6
+RJ edition with optimized geometry. New materials, navigation lights, duct effects, scaling and flight animation for Tidefall.
