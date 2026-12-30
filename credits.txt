@@ -10,3 +10,16 @@ CC0 surface textures from Poly Haven, compressed local editions.
 https://polyhaven.com/a/asphalt_02
 https://polyhaven.com/a/concrete_wall_004
 https://polyhaven.com/a/rusty_metal_02
+
+Tidefall GP • player vehicles
+User's Sketchfab collection, web editions from the RJ fleet. Meshes reduced, oriented, wheel assemblies separated and textures compressed for WebGL. New materials, liveries, lighting and animated effects for Tidefall. Names and specifications in the race are fictional.
+CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
+
+Free Lamborghini Revuelto — ALIEEEN
+https://sketchfab.com/3d-models/free-lamborghini-revuelto-cf52245eb68f48daa909c7ad2a8deaa3
+2020 Maserati MC20 — supercarmodels
+https://sketchfab.com/3d-models/2020-maserati-mc20-7d8f1c2a3b3b4809bdd85f2eb8b23ff5
+Bugatti Bolide — DRIVER-FIRE
+https://sketchfab.com/3d-models/bugatti-bolide-bbbb83ffd9ec4619b8d51b32a1c677cd
+
+Draco decoder © The Draco Authors. Apache 2.0, see motors/draco/LICENSE.txt.
